@@ -10,21 +10,21 @@ namespace MyEpicBTC_calc
 {
     public class BitcoinRates
     {
-        public Data Data { get; set; }
+        public Data? Data { get; set; }
     }
 
     public class Data
     {
         [JsonProperty("BTC-USD")]
-        public BTCUSD BTCUSD { get; set; }
+        public BTCUSD? BTCUSD { get; set; }
         [JsonProperty("BTC-EUR")]
-        public BTCEUR BTCEUR { get; set; }
+        public BTCEUR? BTCEUR { get; set; }
     }
     public class BTCUSD
     {
         public int CCSEQ { get; set; }
         public double VALUE { get; set; }
-        public string VALUE_FLAG { get; set; }
+        public string? VALUE_FLAG { get; set; }
         public int VALUE_LAST_UPDATE_TS { get; set; }
         public int VALUE_LAST_UPDATE_TS_NS { get; set; }
     }
@@ -32,14 +32,14 @@ namespace MyEpicBTC_calc
     {
         public int CCSEQ { get; set; }
         public double VALUE { get; set; }
-        public string VALUE_FLAG { get; set; }
+        public string? VALUE_FLAG { get; set; }
         public int VALUE_LAST_UPDATE_TS { get; set; }
         public int VALUE_LAST_UPDATE_TS_NS { get; set; }
     }
     public class Root
     {
-        public Data Data { get; set; }
-        public Err Err { get; set; }
+        public Data? Data { get; set; }
+        public Err? Err { get; set; }
     }
     public class Err
     {
